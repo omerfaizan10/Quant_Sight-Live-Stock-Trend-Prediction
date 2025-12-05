@@ -1,0 +1,20 @@
+streamlit
+pandas
+numpy
+matplotlib
+yfinance
+requests
+scipy
+ta
+plotly
+reportlab
+feedparser
+scipy
+scikit-learn
+
+# LLM (TinyLlama CPU)
+transformers
+sentencepiece
+accelerate
+torch==2.2.0+cpu --extra-index-url https://download.pytorch.org/whl/cpu
+tensorflow
